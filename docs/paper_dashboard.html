@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Paper trading &middot; Nifty 50 intraday</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1b;--muted:#6b6b66;--line:#e4e4df;--pos:#1a7f4b;--neg:#b3261e;--acc:#2f5bd3;--warn:#fff4d6;--warnb:#e0b54a}
+@media (prefers-color-scheme:dark){:root{--bg:#151514;--card:#1f1f1d;--ink:#ecece8;--muted:#a3a39c;--line:#34342f;--pos:#4cc38a;--neg:#ff7b72;--acc:#8ab4ff;--warn:#3a2f12;--warnb:#9c7a22}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:20px}h1{font-size:22px;margin:0}h2{font-size:16px;margin:0 0 10px}
+.banner{background:var(--warn);border:1px solid var(--warnb);border-radius:8px;padding:10px 14px;margin:12px 0 16px}
+.sub{color:var(--muted);margin-top:4px}.muted{color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.tile,.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.tile .k{color:var(--muted);font-size:12px}.tile .v{font-size:24px;font-weight:650;margin-top:2px;font-variant-numeric:tabular-nums}
+.card{margin-bottom:16px;overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:12px;color:var(--muted);font-weight:600}
+.num{text-align:right;font-variant-numeric:tabular-nums}.pos{color:var(--pos)}.neg{color:var(--neg)}
+.grid2{display:grid;grid-template-columns:3fr 2fr;gap:16px}@media (max-width:860px){.grid2{grid-template-columns:1fr}}
+.eq{width:100%;height:auto}.eq .ln{fill:none;stroke:var(--acc);stroke-width:2}.eq .dot{fill:var(--acc);stroke:var(--card);stroke-width:2}
+.eq .base{stroke:var(--line);stroke-dasharray:4 4}.eq .axis{fill:var(--muted);font-size:13px}
+ul{margin:6px 0 0;padding-left:18px}li{margin:3px 0}
+</style></head><body><main>
+<h1>Paper trading &middot; Nifty 50 intraday, 5 stocks</h1>
+<div class="sub">Friday 18 Dec 2026 &middot; <b>Session finished</b> &middot; updated 13:47:57 IST</div>
+<div class="banner"><b>Paper only: no real orders are sent.</b> Trades are simulated on Yahoo Finance 1-minute prices, which can lag the exchange by a minute or more.
+The same rules lost money in the 58-day backtest (&minus;&#8377;6,669 on &#8377;50,000). This page is here to check that on new days, not to make money. Educational, not investment advice.</div>
+<div class="tiles">
+<div class="tile"><div class="k">Paper account</div><div class="v neg">&#8377;49,641</div><div class="muted">started at &#8377;50,000</div></div>
+<div class="tile"><div class="k">Today, after costs</div><div class="v neg">&minus;&#8377;359</div><div class="muted">realised &minus;&#8377;359</div></div>
+<div class="tile"><div class="k">Trades today</div><div class="v">5 / 5</div><div class="muted">costs &#8377;256</div></div>
+<div class="tile"><div class="k">Paper days so far</div><div class="v">1</div><div class="muted">0% winning &middot; &minus;&#8377;359/day</div></div>
+</div>
+<div class="card"><h2>Today's 5 picks</h2><table>
+<tr><th>Stock</th><th class="num">Move at 9:30</th><th class="num">Range high / low</th><th>Side</th><th class="num">Qty</th><th class="num">Entry</th>
+<th class="num">Target / stop</th><th class="num">Last / exit</th><th class="num">Points</th><th class="num">Costs</th><th class="num">P&amp;L after costs</th><th>Status</th></tr>
+<tr><td><b>INDIGO</b></td><td class='num '>-3.98%</td><td class='num'>5,539.50 / 5,477.50</td><td>SHORT</td><td class='num'>9</td><td class='num'>5,475.86</td><td class='num'>5,465.86 / 5,485.86</td><td class='num'>5,467.50</td><td class='num pos'>+8.36</td><td class='num'>&#8377;52</td><td class='num pos'><b>+&#8377;23</b></td><td>Closed 09:39 &middot; target</td></tr><tr><td><b>BSE</b></td><td class='num '>+3.77%</td><td class='num'>4,184.90 / 4,079.80</td><td>BUY</td><td class='num'>11</td><td class='num'>4,186.16</td><td class='num'>4,196.16 / 4,176.16</td><td class='num'>4,194.90</td><td class='num pos'>+8.74</td><td class='num'>&#8377;49</td><td class='num pos'><b>+&#8377;47</b></td><td>Closed 10:15 &middot; target</td></tr><tr><td><b>ASIANPAINT</b></td><td class='num '>-1.41%</td><td class='num'>2,548.60 / 2,513.00</td><td>BUY</td><td class='num'>19</td><td class='num'>2,549.36</td><td class='num'>2,559.36 / 2,539.36</td><td class='num'>2,538.60</td><td class='num neg'>-10.76</td><td class='num'>&#8377;51</td><td class='num neg'><b>&minus;&#8377;256</b></td><td>Closed 10:26 &middot; stop</td></tr><tr><td><b>HINDUNILVR</b></td><td class='num '>-1.31%</td><td class='num'>2,169.10 / 2,144.70</td><td>SHORT</td><td class='num'>23</td><td class='num'>2,144.06</td><td class='num'>2,134.06 / 2,154.06</td><td class='num'>2,134.70</td><td class='num pos'>+9.36</td><td class='num'>&#8377;52</td><td class='num pos'><b>+&#8377;163</b></td><td>Closed 09:37 &middot; target</td></tr><tr><td><b>SBILIFE</b></td><td class='num '>-1.24%</td><td class='num'>1,820.40 / 1,796.30</td><td>SHORT</td><td class='num'>27</td><td class='num'>1,795.76</td><td class='num'>1,785.76 / 1,805.76</td><td class='num'>1,806.30</td><td class='num neg'>-10.54</td><td class='num'>&#8377;52</td><td class='num neg'><b>&minus;&#8377;336</b></td><td>Closed 09:56 &middot; stop</td></tr></table></div>
+<div class="grid2">
+<div class="card"><h2>Paper account by day</h2><svg viewBox="0 0 720 200" class="eq" role="img" aria-label="Paper account value by day"><line x1="36" x2="684" y1="83.1" y2="83.1" class="base"/><text x="36" y="77.1" class="axis">start &#8377;50,000</text><polyline points="36.0,83.1 684.0,116.9" class="ln"/><circle cx="36.0" cy="83.1" r="4" class="dot"><title>Start: &#8377;50,000</title></circle><circle cx="36.0" cy="83.1" r="12" fill="transparent"><title>Start: &#8377;50,000</title></circle><circle cx="684.0" cy="116.9" r="4" class="dot"><title>18 Dec: &#8377;49,641</title></circle><circle cx="684.0" cy="116.9" r="12" fill="transparent"><title>18 Dec: &#8377;49,641</title></circle><text x="684" y="106.9" class="axis" text-anchor="end">&#8377;49,641</text></svg>
+<p class="muted">Backtest of these rules: &minus;&#8377;115/day on average, 41% winning days over 58 days.</p>
+<p><b>Too early to judge: at least 40 paper days are needed before the result means much.</b></p></div>
+<div class="card"><h2>Rules being tested</h2><ul>
+<li>&#8377;50,000 at 5&times; intraday leverage: &#8377;50,000 exposure in each of 5 stocks.</li>
+<li>9:30: pick the 5 Nifty 50 stocks that moved most from yesterday's close.</li>
+<li>Buy if the price breaks the 9:15&ndash;9:30 high, short if it breaks the low. No new trades after 14:30.</li>
+<li>Exit at +10 points or &minus;10 points; anything open closes at 15:15.</li>
+<li>0.03% slippage on each fill and full NSE intraday charges.</li></ul>
+<p class="muted">Before any real money: 40+ paper days that beat costs, then your broker's API with your own keys, entered by you.</p></div>
+</div>
+<div class="card"><h2>Past paper days</h2><table><tr><th>Day</th><th class="num">Trades</th><th class="num">Targets</th><th class="num">Stops</th><th class="num">Costs</th><th class="num">Net</th></tr>
+<tr><td>Fri 18 Dec</td><td class='num'>5</td><td class='num'>3</td><td class='num'>2</td><td class='num'>&#8377;256</td><td class='num neg'><b>&minus;&#8377;359</b></td></tr></table></div>
+</main></body></html>

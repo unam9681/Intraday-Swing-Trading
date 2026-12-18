@@ -1,0 +1,11 @@
+# local environment and caches
+.venv/
+__pycache__/
+*.pyc
+# downloaded market data and local run outputs (large or machine-specific)
+data/
+reports/
+*.log
+# adaptation of a third-party guide: keep local, do not publish
+Setup-Atlas-Nifty50-Stocks.*
+build_atlas.py
