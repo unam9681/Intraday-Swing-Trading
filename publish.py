@@ -44,7 +44,7 @@ def publish(note: str = "update dashboards", force: bool = False) -> str:
             src = HERE / "reports" / f
             if src.exists():
                 shutil.copyfile(src, DOCS / f)
-        now = dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)
+        now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(hours=5, minutes=30)
         (DOCS / "index.html").write_text(INDEX.format(when=now.strftime("%d %b %H:%M")), encoding="utf-8")
         (DOCS / ".nojekyll").touch()
         _git("add", "docs")
